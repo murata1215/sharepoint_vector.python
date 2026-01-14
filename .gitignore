@@ -1,0 +1,63 @@
+# Environment variables (contains secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials and passwords
+pass_*.txt
+*.pem
+*.key
+
+# Database config with passwords
+db_config.json
+
+# Temporary files
+temp/
+*.tmp
+*.log
+
+# Output files (large JSON exports)
+Output/
+*.json
+
+# SQLite databases
+*.db
+
+# Input test files
+input/
+
+# Installer files
+*.msi
+
+# Duplicate directories
+document_vector/document_vector/
+
+# PostgreSQL client (too large)
+sharepoint_crawler/lib/
+
+# Reference files (optional)
+refalence/
+
+# Debug files
+debug_*.php
+
+# Claude Code
+.claude/

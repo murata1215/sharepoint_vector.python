@@ -1,0 +1,16 @@
+# Document parsing
+openpyxl>=3.1.0       # Excel (.xlsx)
+python-docx>=1.1.0    # Word (.docx)
+python-pptx>=0.6.23   # PowerPoint (.pptx)
+PyMuPDF>=1.24.0       # PDF (.pdf)
+Pillow>=10.0.0        # Image processing
+
+# API clients
+anthropic>=0.40.0
+openai>=1.0.0
+
+# Vector similarity (using numpy for cosine similarity)
+numpy>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0

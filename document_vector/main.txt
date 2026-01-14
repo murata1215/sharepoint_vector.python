@@ -1,0 +1,49 @@
+● このドキュメントベクトル検索システムの使い方を説明します。
+
+  概要
+
+  Excel、Word、PowerPoint、PDFからテキスト・画像を抽出し、自然言語で検索できるシステムです。
+
+  セットアップ
+
+  # 1. 仮想環境を作成・有効化
+  python -m venv venv
+  .\venv\Scripts\activate
+
+  # 2. 依存関係インストール
+  pip install -r requirements.txt
+
+  # 3. .envファイルにAPIキーを設定
+  OPENAI_API_KEY=your_key     # 必須
+  ANTHROPIC_API_KEY=your_key  # 省略可
+
+  基本的な使い方
+
+  Step 1: ドキュメントを配置
+
+  input/ フォルダに検索対象のファイル（.xlsx, .docx, .pptx, .pdf）を入れる
+
+  Step 2: パイプライン実行（ベクトル化）
+
+  .\venv\Scripts\python.exe main.py
+
+  オプション:
+  - --clear : DBをクリアして再実行
+  - --no-images : 画像解析をスキップ（API料金節約）
+
+  Step 3: 検索
+
+  # 単発クエリ
+  .\venv\Scripts\python.exe src/search.py -q "検索したいキーワード"
+
+  # 結果数を指定（デフォルト5件）
+  .\venv\Scripts\python.exe src/search.py -q "エラー対応" -n 10
+
+  # 対話モード（連続して検索）
+  .\venv\Scripts\python.exe src/search.py
+
+  注意点
+
+  - OpenAI APIキーは必須（ベクトル化に使用）
+  - 画像解析はAPI料金がかかるため、大量処理時は --no-images 推奨
+  - 同じファイルを再処理すると自動で上書き更新される
